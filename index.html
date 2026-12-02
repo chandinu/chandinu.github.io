@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <meta name="description" content="The personal portfolio of Isum Chandinu — practical digital applications and software projects.">
+  <title>Isum Chandinu — Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Isum Chandinu home">
+        <span class="mark">IC</span><span>ISUM CHANDINU</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#approach">Approach</a>
+        <a class="nav-cta" href="https://github.com/chandinu" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL DIGITAL PORTFOLIO</p>
+          <h1>Practical ideas.<br><span>Working applications.</span></h1>
+          <p class="hero-lede">I'm Isum Chandinu. I design and build digital tools that turn everyday problems and real workflows into usable applications.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my projects <span>↓</span></a>
+            <a class="text-link" href="https://github.com/chandinu" target="_blank" rel="noreferrer">View GitHub profile ↗</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>03</strong><span>Featured projects</span></div>
+            <div><strong>Build · Test · Improve</strong><span>My working approach</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract geometric illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orb-core"><span>IC</span></div>
+          <span class="art-label label-one">IDEAS</span>
+          <span class="art-label label-two">SYSTEMS</span>
+          <span class="art-label label-three">APPLICATIONS</span>
+          <div class="art-dot dot-one"></div><div class="art-dot dot-two"></div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECTED WORK</p><h2>Applications I've built.</h2></div>
+          <p class="section-note">Explore the purpose, features and release status of each project.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-daytrace">
+            <div class="project-top"><span class="project-index">01 / PRODUCTIVITY</span><span class="status status-prep">Release preparation</span></div>
+            <div class="project-icon icon-daytrace">◷</div>
+            <h3>DAYTRACE</h3>
+            <p class="project-tagline">A clearer record of how time is spent.</p>
+            <p class="project-description">An activity-observation application for recording what happens throughout the day, reviewing a timeline and understanding patterns from personal records.</p>
+            <div class="feature-list"><span>Timestamped activity log</span><span>Timeline review</span><span>Data export</span><span>Installable PWA</span></div>
+            <div class="project-footer"><span class="tech">React · TypeScript · Firebase</span><span class="coming-soon">Public demo coming soon</span></div>
+          </article>
+
+          <article class="project-card project-spendwise">
+            <div class="project-top"><span class="project-index">02 / FINANCE</span><span class="status status-live">Existing live version</span></div>
+            <div class="project-icon icon-spendwise">↗</div>
+            <h3>SpendWise</h3>
+            <p class="project-tagline">Personal finances, made easier to understand.</p>
+            <p class="project-description">A personal expense and budget tracker for recording income and spending, organising transactions and reviewing financial activity.</p>
+            <div class="feature-list"><span>Income & expense records</span><span>Budgets by category</span><span>Reports & summaries</span><span>CSV / backup export</span></div>
+            <div class="project-footer"><span class="tech">HTML · CSS · JavaScript</span><a class="card-link" href="https://legendary-pie-f27426.netlify.app/" target="_blank" rel="noreferrer">Open current version ↗</a></div>
+            <p class="disclaimer">Current version stores records in the browser on the device being used. Do not enter sensitive financial information into a shared device.</p>
+          </article>
+
+          <article class="project-card project-office">
+            <div class="project-top"><span class="project-index">03 / BUSINESS WORKFLOWS</span><span class="status status-prep">Public demo preparation</span></div>
+            <div class="project-icon icon-office">▤</div>
+            <h3>Office Communication</h3>
+            <p class="project-tagline">Structured information for everyday office work.</p>
+            <p class="project-description">A workplace-oriented application focused on organising operational records, communication and management workflows.</p>
+            <div class="feature-list"><span>Structured records</span><span>Workflow support</span><span>Management views</span><span>Role-aware access (to verify)</span></div>
+            <div class="project-footer"><span class="tech">React · TypeScript · Firebase</span><a class="card-link" href="https://github.com/chandinu/office-communication-system" target="_blank" rel="noreferrer">Repository ↗</a></div>
+            <p class="disclaimer">A separate demonstration environment with fictional data will be prepared before public release. No employer or customer data belongs in the demo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-panel">
+          <div><p class="eyebrow">ABOUT</p><h2>Building useful things<br>from real needs.</h2></div>
+          <div class="about-copy">
+            <p>I’m interested in practical software development, workflow improvement and turning ideas into working digital tools. My projects explore personal activity tracking, financial organisation and workplace systems.</p>
+            <p>This portfolio documents the purpose, implementation and progress of each application. Features and technologies will be updated as each public release is tested and verified.</p>
+            <a class="text-link" href="https://github.com/chandinu" target="_blank" rel="noreferrer">Find my work on GitHub ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section approach-section" id="approach">
+        <p class="eyebrow">HOW I WORK</p>
+        <h2>From problem to public release.</h2>
+        <div class="approach-grid">
+          <div><span>01</span><h3>Understand</h3><p>Identify the problem, users and practical requirements.</p></div>
+          <div><span>02</span><h3>Build</h3><p>Develop a focused solution and make its core workflow usable.</p></div>
+          <div><span>03</span><h3>Verify</h3><p>Test real behaviour, data handling, security and edge cases.</p></div>
+          <div><span>04</span><h3>Publish</h3><p>Document the project and make a safe public version accessible.</p></div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Interested in the work?</h2>
+        <p>Explore the projects or visit my GitHub profile for development updates.</p>
+        <a class="button button-primary" href="https://github.com/chandinu" target="_blank" rel="noreferrer">Visit GitHub ↗</a>
+      </section>
+    </main>
+
+    <footer><a class="wordmark" href="#home"><span class="mark">IC</span><span>ISUM CHANDINU</span></a><span>Personal project portfolio · 2026</span><a href="#home">Back to top ↑</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
