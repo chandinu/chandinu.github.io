@@ -147,19 +147,6 @@ button {
   white-space: nowrap;
 }
 
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 25px;
-  height: 25px;
-  border: 1px solid var(--border-strong);
-  color: var(--text-heading);
-  font-family: var(--font-serif);
-  font-size: 0.625rem;
-  letter-spacing: 0.04em;
-}
-
 .desktop-nav {
   display: none;
 }
@@ -272,8 +259,8 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 2.75rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
   align-items: center;
 }
 
@@ -389,38 +376,6 @@ button {
   margin-left: 1rem;
   padding-left: 1rem;
   border-left: 1px solid var(--border-strong);
-}
-
-.hero-visual {
-  display: flex;
-  justify-content: center;
-}
-
-.identity-mark {
-  width: min(240px, 64vw);
-  aspect-ratio: 1 / 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-secondary);
-}
-
-.identity-monogram {
-  color: var(--text-heading);
-  font-family: var(--font-serif);
-  font-size: clamp(5rem, 12vw, 8rem);
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  line-height: 1;
-}
-
-.identity-rule {
-  width: 2.5rem;
-  height: 1px;
-  background: var(--text-supporting);
 }
 
 /* Standard Sections */
@@ -855,19 +810,6 @@ button {
   .menu-toggle,
   .mobile-nav {
     display: none !important;
-  }
-
-  .hero-grid {
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
-    gap: 3rem;
-  }
-
-  .hero-visual {
-    justify-content: flex-end;
-  }
-
-  .identity-mark {
-    width: 260px;
   }
 
   .section-grid {
