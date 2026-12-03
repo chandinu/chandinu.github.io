@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#08090D"/>
-  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#292E38" stroke-width="2"/>
-  <line x1="100" y1="430" x2="720" y2="430" stroke="#454B56" stroke-width="1.5"/>
-  <text x="100" y="190" fill="#858B97" font-family="system-ui, -apple-system, sans-serif" font-size="20" letter-spacing="6">MONARCH OF MOON</text>
-  <text x="100" y="275" fill="#E5E7EB" font-family="Georgia, serif" font-size="64" letter-spacing="4">ISUM CHANDINU</text>
-  <text x="100" y="335" fill="#BFC3CC" font-family="Georgia, serif" font-size="30" letter-spacing="1.5">Independent Creator</text>
-  <text x="100" y="388" fill="#858B97" font-family="system-ui, -apple-system, sans-serif" font-size="22" letter-spacing="1">Business · Communication · Operations · Digital Creation</text>
-  <text x="100" y="485" fill="#858B97" font-family="system-ui, -apple-system, sans-serif" font-size="20" letter-spacing="2">chandinu.github.io</text>
-  <g transform="translate(830, 145)">
-    <circle cx="170" cy="170" r="150" fill="none" stroke="#292E38" stroke-width="1.5"/>
-    <circle cx="170" cy="170" r="118" fill="none" stroke="#292E38" stroke-width="1.5" stroke-dasharray="4 6"/>
-    <path d="M198 78a92 92 0 1 0 70 152A80 80 0 0 1 198 78Z" fill="#11141C" stroke="#BFC3CC" stroke-width="2" stroke-linejoin="round"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><radialGradient id="g"><stop stop-color="#39365e" stop-opacity=".75"/><stop offset="1" stop-color="#0b0d12" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="630" fill="#0b0d12"/><circle cx="930" cy="310" r="350" fill="url(#g)"/><g fill="none" stroke="#7774b8" stroke-width="2" opacity=".75"><ellipse cx="930" cy="310" rx="230" ry="88" transform="rotate(-34 930 310)"/><ellipse cx="930" cy="310" rx="230" ry="88" transform="rotate(34 930 310)" opacity=".55"/><circle cx="930" cy="310" r="125" stroke="#343946"/></g><circle cx="930" cy="310" r="9" fill="#d8d7ff"/><circle cx="1100" cy="195" r="6" fill="#a8a4ff"/><text x="88" y="185" fill="#a8a4ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="6">ISUM CHANDINU</text><text x="88" y="295" fill="#e9eaf0" font-family="Arial,sans-serif" font-size="72" font-weight="600" letter-spacing="-3">VISION.</text><text x="88" y="380" fill="#e9eaf0" font-family="Arial,sans-serif" font-size="72" font-weight="600" letter-spacing="-3">MASTERY.</text><text x="88" y="465" fill="#e9eaf0" font-family="Arial,sans-serif" font-size="72" font-weight="600" letter-spacing="-3">IMPACT.</text><text x="90" y="540" fill="#8991a2" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">BUSINESS · COMMUNICATION · CREATION</text></svg>
