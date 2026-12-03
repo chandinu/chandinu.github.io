@@ -1,35 +1,68 @@
-# Isum Chandinu — Personal Digital Portfolio
+# ISUM CHANDINU — Portfolio (`chandinu.github.io`)
 
-A static, responsive portfolio website for showcasing three software projects.
+Static personal portfolio website for **Isum Chandinu** (Independent Creator | Business & Operations Professional), designed under the **Monarch of Moon** visual system.
 
-## Files
-- `index.html` — portfolio content and project cards
-- `styles.css` — responsive visual design
-- `script.js` — small navigation enhancement
+## Structure
 
-## Preview locally
-Open `index.html` in a browser. No build step or package installation is required.
+```text
+portfolio/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── assets/
+│   ├── favicon.svg
+│   └── og-image.svg
+├── robots.txt
+├── sitemap.xml
+├── .nojekyll
+└── README.md
+```
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository named `chandinu.github.io` under the GitHub account `chandinu`.
-2. Upload `index.html`, `styles.css`, `script.js`, and this README to the repository root.
-3. In repository Settings → Pages, select **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)`, then save.
-5. After GitHub Pages finishes deploying, visit `https://chandinu.github.io`.
+## Technical Stack
 
-If the GitHub username differs, change the repository name and resulting URL accordingly.
+- HTML5 (semantic landmarks, skip link, Open Graph metadata)
+- CSS3 (custom properties, CSS Grid/Flexbox, `prefers-reduced-motion`, zero external font or framework dependencies)
+- Vanilla JavaScript (mobile menu toggle, Escape key handling, auto-close on link selection and desktop resize)
 
-## Before public release
-- Replace or confirm the GitHub profile URL if needed.
-- Add a professional email/contact link only if you want it public.
-- Add a downloadable CV PDF when ready.
-- Replace the DAYTRACE and Office Communication release-status labels after their public demos are deployed and tested.
-- Verify every feature claim against the actual application.
-- For Office Communication, use a separate demo project/database populated only with fictional data. Never connect the public demo to employer production records.
-- For DAYTRACE, provide a fresh demo workspace or local-only visitor mode; never expose personal activity records.
-- SpendWise currently links to the existing Netlify deployment. It stores entries in the browser on the device being used; do not present it as cloud-synchronised.
+## Deploying to GitHub Pages
 
-## Suggested source visibility
-- Keep the portfolio repository public.
-- Publish only application repositories whose source has been checked for credentials, private configuration, personal data, and employer information.
-- Keep sensitive Office Communication backend code and configuration private where necessary; publish a separate demo frontend or sanitized public repository if appropriate.
+1. Extract the deliverable archive and open the `portfolio/` directory.
+2. Clone or open your `chandinu/chandinu.github.io` repository locally (or use the GitHub web upload interface).
+3. Copy **all files and folders inside `portfolio/`** (including the hidden `.nojekyll` file) into the **root** of the `chandinu.github.io` repository:
+   - `index.html`
+   - `css/style.css`
+   - `js/main.js`
+   - `assets/favicon.svg`
+   - `assets/og-image.svg`
+   - `robots.txt`
+   - `sitemap.xml`
+   - `.nojekyll`
+   - `README.md`
+4. Commit and push to the `main` branch (or the configured GitHub Pages source branch).
+5. In the repository **Settings → Pages**, confirm the source is set to **Deploy from a branch** (`main` / `/(root)`).
+6. Visit `https://chandinu.github.io/` after deployment completes.
+
+## Manual Testing Checklist
+
+Because automated headless browser rendering was not executed in the build environment, verify the following in a live browser (Chrome, Firefox, Safari, or Edge) before or immediately after publishing:
+
+### Responsive Viewports
+- [ ] `360px` (compact mobile): no horizontal overflow, readable text, moon graphic scales cleanly.
+- [ ] `390px` (standard mobile): project cards and buttons fit comfortably without clipping.
+- [ ] `430px` (large mobile): footer links and contact cards wrap cleanly.
+- [ ] `768px` (tablet): desktop navigation appears, two-column grids align cleanly.
+- [ ] `1024px` (small desktop): 3-column interests grid and asymmetric section rails align.
+- [ ] `1440px` (standard desktop): balanced whitespace and `1120px` max container width.
+- [ ] `1920px` (large desktop): centered layout with no excessive empty gaps.
+
+### Navigation & Accessibility
+- [ ] Tabbing from the top of the page reveals the **Skip to main content** link and jumps to `#main-content`.
+- [ ] All header, hero, and footer anchor links scroll to their matching sections (`#profile`, `#projects`, `#experience`, `#interests`, `#approach`, `#about`, `#contact`, `#top`).
+- [ ] On mobile (`< 768px`), the **Menu** button opens and closes the mobile navigation drawer.
+- [ ] Selecting any mobile navigation link closes the drawer and navigates to the target section.
+- [ ] Pressing `Escape` while the mobile drawer is open closes the drawer and returns focus to the Menu button.
+- [ ] External links (LinkedIn, GitHub, Spendwise prototype, Office Communication repository) open in a new tab with `rel="noopener noreferrer"`.
+- [ ] Browser DevTools Console shows zero errors or missing asset 404s.
+- [ ] Enabling `prefers-reduced-motion: reduce` in OS/DevTools disables smooth scrolling and transitions.
