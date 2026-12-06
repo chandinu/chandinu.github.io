@@ -1123,3 +1123,142 @@ html, body,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+
+/* Silver depth refinement — inspired by the supplied abstract references.
+   Decorative CSS only: existing content, structure and navigation remain unchanged. */
+.hero {
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 78% 12%, rgba(205, 207, 210, 0.075), transparent 34%),
+    radial-gradient(ellipse at 72% 88%, rgba(155, 157, 160, 0.045), transparent 38%),
+    #000;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: 50%;
+  transform-origin: center;
+}
+
+.hero::before {
+  width: min(78vw, 980px);
+  height: min(105vw, 1120px);
+  min-width: 560px;
+  min-height: 680px;
+  top: -42%;
+  right: -18%;
+  border: 1px solid rgba(205, 207, 210, 0.12);
+  box-shadow:
+    -18px 8px 34px -30px rgba(235, 236, 238, 0.72),
+    inset 18px 0 30px -32px rgba(235, 236, 238, 0.7);
+  background:
+    linear-gradient(128deg, transparent 55%, rgba(220, 222, 224, 0.035) 64%, transparent 72%);
+  animation: silver-drift 26s ease-in-out infinite alternate;
+}
+
+.hero::after {
+  width: min(92vw, 1120px);
+  height: min(52vw, 620px);
+  min-width: 620px;
+  min-height: 360px;
+  right: -25%;
+  bottom: -57%;
+  border: 1px solid rgba(205, 207, 210, 0.16);
+  box-shadow:
+    0 -2px 18px -16px rgba(245, 245, 245, 0.95),
+    0 -12px 38px -34px rgba(220, 222, 224, 0.9);
+  transform: rotate(-25deg);
+  animation: silver-breathe 18s ease-in-out infinite alternate;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.divider,
+.divider-strong {
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0.025),
+    rgba(210,212,215,0.34) 48%,
+    rgba(255,255,255,0.025));
+}
+
+.section-alt {
+  background:
+    radial-gradient(ellipse at 88% 18%, rgba(190, 192, 195, 0.025), transparent 42%),
+    #050505;
+}
+
+.project-card,
+.interest-card,
+.contact-card,
+.list-panel {
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card::before,
+.interest-card::before,
+.contact-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  width: 42%;
+  height: 1px;
+  opacity: 0.5;
+  background: linear-gradient(90deg, transparent, rgba(220,222,224,0.28), transparent);
+  pointer-events: none;
+}
+
+.project-card:hover,
+.interest-card:hover,
+.contact-card:hover {
+  box-shadow: 0 12px 42px -34px rgba(225, 227, 230, 0.42);
+}
+
+@keyframes silver-drift {
+  from { transform: rotate(-9deg) translate3d(0, 0, 0); }
+  to { transform: rotate(-5deg) translate3d(-1.2%, 1.1%, 0); }
+}
+
+@keyframes silver-breathe {
+  from { opacity: 0.52; transform: rotate(-25deg) translate3d(0, 0, 0); }
+  to { opacity: 0.9; transform: rotate(-22deg) translate3d(-1%, -1%, 0); }
+}
+
+@media (max-width: 767px) {
+  .hero::before {
+    width: 720px;
+    height: 900px;
+    min-width: 0;
+    min-height: 0;
+    top: -34%;
+    right: -116%;
+    opacity: 0.78;
+  }
+
+  .hero::after {
+    width: 760px;
+    height: 410px;
+    min-width: 0;
+    min-height: 0;
+    right: -104%;
+    bottom: -34%;
+    opacity: 0.72;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::before,
+  .hero::after {
+    animation: none;
+  }
+}
