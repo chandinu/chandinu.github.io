@@ -1056,3 +1056,70 @@ button {
     transition-duration: 220ms;
   }
 }
+
+
+/* User refinement — true black with neutral silver only */
+:root {
+  --bg-main: #000000;
+  --bg-secondary: #050505;
+  --surface: #090909;
+  --text-silver: #C8C8C8;
+  --text-heading: #F2F2F2;
+  --text-supporting: #888888;
+  --border-subtle: #202020;
+  --border-strong: #414141;
+}
+
+html, body,
+.site-footer {
+  background: #000000;
+}
+
+.hero {
+  background: #000000;
+}
+
+.site-header {
+  background: rgba(0, 0, 0, 0.97);
+  border-bottom-color: #202020;
+}
+
+.section-alt {
+  background: #050505;
+}
+
+.project-card,
+.interest-card,
+.contact-card,
+.list-panel {
+  background: #090909;
+  border-color: #202020;
+}
+
+.btn-primary {
+  background: #D0D0D0;
+  border-color: #D0D0D0;
+  color: #050505;
+}
+
+.btn-primary:hover {
+  background: #F2F2F2;
+  border-color: #F2F2F2;
+  color: #000000;
+}
+
+.btn-secondary,
+.status-badge {
+  background: transparent;
+  border-color: #414141;
+}
+
+.hero-principles span + span {
+  border-left-color: #414141;
+}
+
+@media (min-width: 640px) {
+  .contact-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
