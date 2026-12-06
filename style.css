@@ -1,13 +1,13 @@
 /* Portfolio Stylesheet — Isum Chandinu */
 :root {
-  --bg-main: #08090D;
-  --bg-secondary: #11141C;
-  --surface: #181C28;
-  --text-silver: #BFC3CC;
-  --text-heading: #E5E7EB;
-  --text-supporting: #858B97;
-  --border-subtle: #292E38;
-  --border-strong: #454B56;
+  --bg-main: #050505;
+  --bg-secondary: #0A0A0B;
+  --surface: #111214;
+  --text-silver: #C4C5C7;
+  --text-heading: #F0F0F0;
+  --text-supporting: #85878A;
+  --border-subtle: #242527;
+  --border-strong: #45474A;
 
   --font-serif: Georgia, "Times New Roman", Times, serif;
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -122,7 +122,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(8, 9, 13, 0.94);
+  background-color: rgba(5, 5, 5, 0.94);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -327,7 +327,7 @@ button {
 }
 
 .btn-primary:hover {
-  background-color: #212636;
+  background-color: #202123;
   border-color: var(--text-silver);
 }
 
@@ -851,5 +851,208 @@ button {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+
+/* Final refinement — deep black, neutral silver, restrained detail */
+:root {
+  color-scheme: dark;
+  --bg-main: #050505;
+  --bg-secondary: #090909;
+  --surface: #101112;
+  --text-silver: #C4C5C7;
+  --text-heading: #F0F0F0;
+  --text-supporting: #85878A;
+  --border-subtle: #242527;
+  --border-strong: #45474A;
+}
+
+::selection {
+  color: #050505;
+  background: #C4C5C7;
+}
+
+.site-header {
+  background-color: rgba(5, 5, 5, 0.94);
+  border-bottom-color: #202123;
+}
+
+.hero {
+  position: relative;
+  padding-block: clamp(5rem, 12vw, 9rem);
+  background:
+    radial-gradient(ellipse at 18% 12%, rgba(190, 192, 195, 0.045), transparent 38%),
+    linear-gradient(180deg, #050505 0%, #080808 100%);
+}
+
+.hero-title {
+  letter-spacing: 0.075em;
+  font-size: clamp(2.45rem, 6vw, 4.65rem);
+}
+
+.hero-subtitle {
+  color: #D0D1D3;
+}
+
+.hero-disciplines {
+  color: #929497;
+  letter-spacing: 0.055em;
+}
+
+.hero-principles {
+  gap: 0;
+  margin-top: 2.4rem;
+  margin-bottom: 2.5rem;
+  color: #D9DADD;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+}
+
+.hero-principles span + span {
+  border-left-color: #55575A;
+}
+
+.btn-primary {
+  color: #080808;
+  background: linear-gradient(135deg, #D7D8DA, #AEB0B3);
+  border-color: #D7D8DA;
+}
+
+.btn-primary:hover {
+  color: #050505;
+  background: #F0F0F0;
+  border-color: #F0F0F0;
+}
+
+.btn-secondary {
+  border-color: #45474A;
+}
+
+.btn-secondary:hover,
+.project-card:hover,
+.interest-card:hover,
+.contact-card:hover {
+  border-color: #77797C;
+}
+
+.section-alt {
+  background-color: #090909;
+}
+
+.project-card,
+.interest-card,
+.contact-card,
+.list-panel {
+  background-color: #0D0E0F;
+  border-color: #242527;
+}
+
+.project-card {
+  padding: clamp(1.5rem, 3.2vw, 2.5rem);
+}
+
+.project-header {
+  border-bottom-color: #292A2C;
+}
+
+.project-name,
+.section-heading,
+.panel-heading,
+.interest-title,
+.contact-platform {
+  color: #E7E8E9;
+}
+
+.status-badge {
+  border-color: #45474A;
+  background-color: #090909;
+  color: #D0D1D3;
+}
+
+.tag-list li {
+  background-color: #090909;
+  border-color: #303234;
+}
+
+.limitation-box,
+.transparency-statement {
+  background-color: #090909;
+  border-left-color: #77797C;
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.project-actions .text-link {
+  min-height: 44px;
+  align-items: center;
+}
+
+.footer-philosophy {
+  margin-top: 2rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid #171819;
+  color: #55575A;
+  font-size: 0.68rem;
+  line-height: 1.6;
+  letter-spacing: 0.045em;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .hero-grid {
+    min-height: 350px;
+  }
+
+  .hero-content {
+    max-width: 850px;
+  }
+
+  .hero-actions {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .hero {
+    padding-block: 4.5rem 4rem;
+  }
+
+  .hero-title {
+    overflow-wrap: anywhere;
+    letter-spacing: 0.045em;
+  }
+
+  .hero-principles {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-principles span + span {
+    margin-left: 0.7rem;
+    padding-left: 0.7rem;
+  }
+
+  .project-actions {
+    align-items: flex-start;
+  }
+
+  .footer-philosophy {
+    font-size: 0.64rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-card,
+  .interest-card,
+  .contact-card,
+  .btn,
+  .text-link {
+    transition-duration: 220ms;
   }
 }

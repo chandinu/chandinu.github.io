@@ -1,68 +1,41 @@
-# ISUM CHANDINU — Portfolio (`chandinu.github.io`)
+# ISUM CHANDINU — Personal Portfolio
 
-Static personal portfolio website for **Isum Chandinu** (Independent Creator | Business & Operations Professional), designed under the **Monarch of Moon** visual system.
+A static portfolio for Isum Chandinu, presented as an Independent Creator with a broad business perspective and selected independent projects.
+
+## Live website
+
+https://chandinu.github.io/
 
 ## Structure
 
-```text
-portfolio/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-├── assets/
-│   ├── favicon.svg
-│   └── og-image.svg
-├── robots.txt
-├── sitemap.xml
-├── .nojekyll
-└── README.md
-```
+- `index.html` — semantic page structure and metadata
+- `style.css` — responsive deep-black and silver visual system
+- `main.js` — accessible mobile navigation
+- `favicon.svg` — minimal site favicon
+- `og-image.svg` — typographic social-sharing preview
+- `robots.txt`, `sitemap.xml`, `.nojekyll` — site publishing metadata
 
-## Technical Stack
+## Design and content
 
-- HTML5 (semantic landmarks, skip link, Open Graph metadata)
-- CSS3 (custom properties, CSS Grid/Flexbox, `prefers-reduced-motion`, zero external font or framework dependencies)
-- Vanilla JavaScript (mobile menu toggle, Escape key handling, auto-close on link selection and desktop resize)
+- Existing site structure refined rather than replaced.
+- Business and commercial focus presented before selected projects.
+- No portrait, avatar, monogram, or decorative imagery.
+- AI-assisted project work is described transparently.
+- The closing philosophy appears once at the bottom of the page.
+- Responsive layouts, keyboard focus styles, skip link, reduced-motion support, and mobile menu behavior are retained.
 
-## Deploying to GitHub Pages
+## Selected projects
 
-1. Extract the deliverable archive and open the `portfolio/` directory.
-2. Clone or open your `chandinu/chandinu.github.io` repository locally (or use the GitHub web upload interface).
-3. Copy **all files and folders inside `portfolio/`** (including the hidden `.nojekyll` file) into the **root** of the `chandinu.github.io` repository:
-   - `index.html`
-   - `css/style.css`
-   - `js/main.js`
-   - `assets/favicon.svg`
-   - `assets/og-image.svg`
-   - `robots.txt`
-   - `sitemap.xml`
-   - `.nojekyll`
-   - `README.md`
-4. Commit and push to the `main` branch (or the configured GitHub Pages source branch).
-5. In the repository **Settings → Pages**, confirm the source is set to **Deploy from a branch** (`main` / `/(root)`).
-6. Visit `https://chandinu.github.io/` after deployment completes.
+- DAYTRACE — https://daytrace-demo.pages.dev/
+- SPENDWISE — https://legendary-pie-f27426.netlify.app/
+- OFFICE COMMUNICATION — https://ocms-portfolio-demo.pages.dev/
 
-## Manual Testing Checklist
+The Spendwise link points to the previously supplied Netlify deployment. Confirm its current availability before treating it as a final public demo destination.
 
-Because automated headless browser rendering was not executed in the build environment, verify the following in a live browser (Chrome, Firefox, Safari, or Edge) before or immediately after publishing:
+## Deployment
 
-### Responsive Viewports
-- [ ] `360px` (compact mobile): no horizontal overflow, readable text, moon graphic scales cleanly.
-- [ ] `390px` (standard mobile): project cards and buttons fit comfortably without clipping.
-- [ ] `430px` (large mobile): footer links and contact cards wrap cleanly.
-- [ ] `768px` (tablet): desktop navigation appears, two-column grids align cleanly.
-- [ ] `1024px` (small desktop): 3-column interests grid and asymmetric section rails align.
-- [ ] `1440px` (standard desktop): balanced whitespace and `1120px` max container width.
-- [ ] `1920px` (large desktop): centered layout with no excessive empty gaps.
+The site is configured as a static GitHub Pages project served from the repository root. Changes to the `main` branch publish to https://chandinu.github.io/ once the Pages deployment completes.
 
-### Navigation & Accessibility
-- [ ] Tabbing from the top of the page reveals the **Skip to main content** link and jumps to `#main-content`.
-- [ ] All header, hero, and footer anchor links scroll to their matching sections (`#profile`, `#projects`, `#experience`, `#interests`, `#approach`, `#about`, `#contact`, `#top`).
-- [ ] On mobile (`< 768px`), the **Menu** button opens and closes the mobile navigation drawer.
-- [ ] Selecting any mobile navigation link closes the drawer and navigates to the target section.
-- [ ] Pressing `Escape` while the mobile drawer is open closes the drawer and returns focus to the Menu button.
-- [ ] External links (LinkedIn, GitHub, Spendwise prototype, Office Communication repository) open in a new tab with `rel="noopener noreferrer"`.
-- [ ] Browser DevTools Console shows zero errors or missing asset 404s.
-- [ ] Enabling `prefers-reduced-motion: reduce` in OS/DevTools disables smooth scrolling and transitions.
+## Manual verification
+
+Check the site at mobile, tablet, and desktop widths; test every navigation anchor and project link; confirm the browser console is free of errors; and verify the GitHub Pages deployment after publishing.
